@@ -1,4 +1,4 @@
-#include<conio.h>
+functio#include<conio.h>
 #include<iostream>
 #include<stdio.h>
 template <typename T , typename u> 
