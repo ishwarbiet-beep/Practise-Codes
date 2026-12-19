@@ -14,4 +14,3 @@ void display(int arr[],int ptr){
         std::cout<<arr[i]<<std::endl;
     }
 }
-
